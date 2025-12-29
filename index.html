@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2024 수련회 마니또 확인</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>🤲 수련회 마니또</h1>
+            <p>서로를 위해 기도하며 사랑을 나누어요</p>
+        </header>
+
+        <main>
+            <div class="card">
+                <div id="input-section">
+                    <div class="input-group">
+                        <label for="username">이름</label>
+                        <input type="text" id="username" placeholder="이름을 입력하세요 (예: 홍길동)">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="birthdate">생년월일 (8자리)</label>
+                        <input type="tel" id="birthdate" placeholder="예: 19980101" maxlength="8" inputmode="numeric" pattern="[0-9]*">
+                    </div>
+
+                    <button id="check-btn">내 마니띠 확인하기</button>
+                </div>
+
+                <div id="result-section" class="hidden">
+                    <div class="result-content">
+                        <p class="intro-text"><span id="user-display"></span>님의 마니띠는</p>
+                        <h2 id="manittee-name"></h2>
+                        <p class="outro-text">입니다!</p>
+                        <div class="message-box">
+                            <p>수련회 기간 동안<br>들키지 않게 잘 챙겨주세요 🤫</p>
+                        </div>
+                    </div>
+                    <button id="reset-btn" class="secondary-btn">다시 조회하기</button>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>2024 Church Retreat Manito System</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
